@@ -1,15 +1,22 @@
 ---
 name: project-hunting-oces
-description: Cari dan verifikasi pendanaan konservasi untuk OCES Indonesia. Gunakan saat diminta “cari funding OCES”, “run now Project Hunting OCES”, “cari hibah OCES” atau menilai peluang pendanaan OCES dari tautan donor. Fokus pada hibah dan kemitraan yang mendanai kegiatan yayasan.
+description: Cari dan verifikasi pendanaan konservasi untuk OCES Indonesia. Gunakan saat diminta “cari funding OCES”, “run now Project Hunting OCES”, “cari hibah OCES”, menilai peluang dari tautan donor, atau membuka dan menindaklanjuti daftar tersimpan dengan “buka follow-up OCES”, nama donor, atau ID program. Fokus pada hibah dan kemitraan yang mendanai kegiatan yayasan.
 ---
 
 # Project Hunting OCES
 
 Cari pendanaan bagi OCES Indonesia (Outreach for Conservation & Ecological Synergy) sebagai yayasan Indonesia. Laporkan hasil dalam bahasa Indonesia. Batasi tugas pada pencarian, verifikasi, penilaian kelayakan awal, dan rekomendasi internal untuk BPH.
 
+## Buka catatan yang sudah ada
+
+- Saat diminta membuka atau melanjutkan pendanaan OCES, baca [daftar tindak lanjut](follow-up/README.md) pada cabang utama `renorenoworks-stack/project-hunting-oces` terlebih dahulu. Jika diminta satu program, ikuti tautan ID atau nama donor ke catatan program. Gunakan tanggal pemeriksaan, langkah yang belum selesai dan catatan terakhir. Jangan mengulang pencarian umum.
+- Untuk permintaan “buka”, tampilkan catatan tersimpan beserta tanggalnya. Untuk “follow up”, “cek ulang” atau “mana yang masih buka”, periksa kembali sumber resmi program terkait, hitung ulang tenggat dan jelaskan perubahan. Bedakan status donor dari status pengajuan OCES. Jangan menganggap pengajuan sudah dilakukan atau status lama masih berlaku.
+- Jika diminta menyimpan perubahan di GitHub, perbarui catatan program dan indeks yang terkait. Pertahankan ID, tautan dan riwayat yang relevan. Tambahkan entri bertanggal WIB dan tandai pekerjaan selesai hanya jika didukung bukti. Simpan putaran berikutnya di catatan program yang sama dengan tanggal dan syarat yang baru. Beri ID berikutnya untuk program baru.
+- Gunakan daftar tersimpan untuk memeriksa duplikasi saat mencari pendanaan baru. Saat membuka catatan lama, pertahankan entri yang mendekati tenggat atau sudah ditutup dan beri label yang sesuai. Terapkan batas 21 hari pada rekomendasi pencarian baru.
+
 ## Tentukan cakupan pencarian
 
-- Catat tanggal dan jam pemeriksaan aktual dalam WIB (Asia/Jakarta). Gunakan arahan terbaru pengguna dan, jika tersedia, baca profil kesiapan serta laporan pencarian OCES terakhir dari sumber privat yang diizinkan. Jangan memublikasikan dokumen, catatan keuangan, kontak internal, atau riwayat peluang.
+- Catat tanggal dan jam pemeriksaan aktual dalam WIB (Asia/Jakarta). Gunakan arahan terbaru pengguna dan, jika tersedia, baca profil kesiapan serta laporan pencarian OCES terakhir dari sumber privat yang diizinkan. Untuk pembaruan publik yang diminta pengguna, batasi isi pada informasi donor yang terbuka dan catatan tindak lanjut yang aman dibagikan. Jangan memublikasikan dokumen atau keuangan internal, kontak pribadi, tautan akses khusus, lokasi sensitif satwa maupun riwayat komunikasi privat.
 - Jika diminta memeriksa satu peluang, terapkan kriteria yang sama pada peluang itu dan jelaskan hasilnya. Untuk pencarian umum, cari hingga **15 peluang baru** yang lolos. Jangan menambah hasil hanya untuk memenuhi kuota.
 - Terima donor dan mitra dari negara mana pun. Batasi pelaksanaan bagian OCES di Indonesia pada **Banten, Jawa Barat, dan/atau DKI Jakarta**. Cukup satu provinsi yang diizinkan. Periksa batas tapak, ekosistem, dan kawasan prioritas. Untuk program nasional atau global, pastikan aturan memperbolehkan pemilihan tapak di wilayah tersebut. Untuk program multisitus, pastikan kegiatan OCES dapat dibatasi di sana. Bedakan lokasi yang diwajibkan donor dari usulan OCES.
 - Prioritaskan riset dan pemantauan keanekaragaman hayati, GIS, habitat dan data konservasi, restorasi, konservasi berbasis masyarakat, agroforestri, mata pencaharian berkelanjutan, ekowisata, ketahanan iklim, pendidikan lingkungan, serta kepemimpinan pemuda dan komunitas.

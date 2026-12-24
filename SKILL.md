@@ -62,3 +62,10 @@ Awali dengan waktu cek WIB, jumlah hasil per kelompok, tenggat terdekat yang lol
 Untuk tiap peluang A dan B, tampilkan nama dan ID, donor dan negara asal, jenis pendanaan, nilai per hibah beserta mata uang, lokasi dan dasar pemilihannya, peran OCES dan syarat mitra, tanggal pengumuman, tenggat asli dan WIB, sisa hari, bukti penerimaan, status kelayakan, syarat yang belum terpenuhi, skor beserta alasan, dan langkah internal berikutnya. Tautkan langsung ke pengumuman, syarat dan kanal pengajuan resmi. Tandai data yang tidak diumumkan. Jangan menyamakan anggaran program dengan nilai per hibah.
 
 Jika A kosong, katakan apa adanya dan ringkas sumber yang diperiksa. Jangan membuat akun, menghubungi donor, mengunggah berkas, mengirim aplikasi, membuat komitmen atau mengaktifkan jadwal otomatis dalam tugas pencarian ini.
+
+## Sumber dokumen internal untuk pengajuan funding
+
+- Gunakan folder Google Drive internal OCES yang ditunjuk pengguna sebagai sumber utama dokumen pengajuan. Ambil tautan dari konteks privat yang diizinkan; jangan menuliskan tautan akses privat di repository publik.
+- Saat menilai kesiapan atau menyiapkan proposal, periksa isi folder terbaru: company profile, proposal yang tersedia, legalitas, RAB dan dokumen pendukung jika ada. Gunakan versi terbaru yang relevan dan catat tanggal pemeriksaan. Jangan menganggap dokumen yang belum diperiksa tersedia.
+- Cocokkan bukti dokumen dengan persyaratan resmi donor; pisahkan siap diajukan, perlu persiapan, dan tidak memenuhi. Buat daftar kekurangan dan tindakan berikutnya. Jangan mengarang pengalaman, data, anggaran atau komitmen OCES.
+- Jika akses folder gagal, laporkan keterbatasan dan minta akses atau dokumen yang diperlukan. Jangan menyalin dokumen internal ke GitHub publik atau mengirim proposal tanpa persetujuan pengguna.
